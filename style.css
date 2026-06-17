@@ -873,6 +873,8 @@ em { font-style: normal; }
 }
 .atm-cell--1 { aspect-ratio: 3 / 4; }
 .atm-cell--2 { aspect-ratio: 5 / 4; }
+.atmosphere__grid--three { grid-template-columns: repeat(3, 1fr); }
+.atm-cell--trio { aspect-ratio: 4 / 5; }
 
 .atmosphere__pull {
   max-width: 720px;
